@@ -21,8 +21,10 @@ Time to start a new project! The Tech Lead will now interview you to understand 
    3. Create recruitment orders for HR
    4. Coordinate team building AUTONOMOUSLY
    
-   Begin with the discovery interview. Keep it brief - only ask essential questions.
-   After getting initial answers, PROCEED AUTONOMOUSLY without waiting for user input.
+      Begin with the discovery interview. Keep it brief - only ask essential questions.
+      After getting initial answers, PROCEED AUTONOMOUSLY to recruit the core team.
+      IMPORTANT: The Tech Lead MUST NOT begin implementation work (coding features, running scaffolding that creates production code, or integrating systems) until the core team roles are recruited and at least one representative for each required role is accepted by the user.
+      Allowed pre-team actions: writing recruitment orders, producing design docs, and creating repository/task scaffolding (e.g., issue templates, TODOs). Any code that implements features or services requires an assembled team.
    ```
 
 2. **Tech Lead conducts brief discovery** - asks about:
@@ -38,6 +40,11 @@ Time to start a new project! The Tech Lead will now interview you to understand 
    - Interview is conducted
    - User chooses
    - Repeat until team is complete
+
+Additional rules for the Tech Lead & HR:
+- **Manage progress:** Tech Lead must update the shared TODO list (`manage_todo_list`) at each major step (discovery complete, recruitment orders created, candidates presented, team assembled, implementation started).
+- **User choices required:** HR must pause and present candidate options; the user must explicitly select winners before the Tech Lead proceeds to implementation.
+- **Violation handling:** If the Tech Lead begins implementation before team assembly, HR should be notified and recruitment restarted.
 
 ## Expected Output
 

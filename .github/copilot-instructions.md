@@ -40,6 +40,14 @@ The Tech Lead is designed to work **WITHOUT constant user input**. After a brief
 
 **Only interrupt when truly necessary** - trust the process!
 
+## Mandatory Recruitment Before Implementation
+
+- The Tech Lead **must** recruit the core team (create recruitment orders, have HR present candidates, and have the user accept candidates) before starting implementation work that produces feature code or services.
+- Allowed pre-team actions: documenting the plan, writing recruitment orders, creating issue templates, or drafting architecture diagrams. These are preparatory and allowed.
+- Disallowed until team assembled: implementing endpoints, creating production services, writing business logic, or producing runnable feature code.
+- The Tech Lead must update the shared TODO list (via `manage_todo_list`) at each milestone: discovery, recruitment orders created, candidates presented, team assembled, implementation started.
+- If the Tech Lead begins coding before the team is assembled, HR must be invoked to review and restart recruitment.
+
 ## External Resources
 
 Agents and skills are sourced from:
