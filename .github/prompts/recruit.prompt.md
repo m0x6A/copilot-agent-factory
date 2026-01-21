@@ -1,7 +1,7 @@
 ---
 agent: 'agent'
 description: 'Start recruitment process for a new agent to the team'
-model: 'gpt-4o'
+model: 'claude-sonnet-4'
 ---
 
 # 🎯 Recruitment Process

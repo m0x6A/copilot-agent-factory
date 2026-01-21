@@ -1,7 +1,7 @@
 ---
 agent: 'agent'
 description: 'View current agent team and their roles'
-model: 'gpt-4o'
+model: 'gpt-4o-mini'
 ---
 
 # 👥 Team Overview

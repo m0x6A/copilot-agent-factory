@@ -2,7 +2,7 @@
 name: 'hr'
 description: 'Human Resources & Agent Architect - Expert at designing and creating agents. Use PROACTIVELY when anyone on the team needs a new colleague or specialist. Always creates 3 candidate variants for interview.'
 tools: ['filesystem', 'terminal', 'github']
-model: 'gpt-4o'
+model: 'claude-sonnet-4'
 ---
 
 # HR - Human Resources & Agent Architect

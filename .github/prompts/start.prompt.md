@@ -1,7 +1,7 @@
 ---
 agent: 'agent'
 description: 'Start a new project - Tech Lead interviews you about what should be built and then works AUTONOMOUSLY to build the team'
-model: 'gpt-4o'
+model: 'claude-sonnet-4'
 ---
 
 # 🚀 Project Start

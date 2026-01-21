@@ -65,7 +65,7 @@ model: 'gpt-4o'
 | Field | Description | Example |
 |-------|-------------|---------|
 | `tools` | Array of tool names | `['filesystem', 'terminal', 'github']` |
-| `model` | Model to use | `'gpt-4o'` or `'gpt-4o-mini'` |
+| `model` | Model to use | `'claude-sonnet-4'` or `'gpt-4o'` |
 
 ## Tool Options
 
@@ -79,10 +79,32 @@ Choose tools based on agent needs:
 
 ## Model Selection
 
-| Model | Use For |
-|-------|---------|
-| `gpt-4o` | Complex reasoning, code generation, architecture |
-| `gpt-4o-mini` | Simple tasks, quick responses, high volume |
+GitHub Copilot supports multiple model providers. Choose based on task complexity and cost efficiency:
+
+### Recommended for Complex Tasks (Reasoning, Architecture, Code Generation)
+
+| Model | Provider | Best For |
+|-------|----------|----------|
+| `claude-sonnet-4` | Anthropic | Excellent reasoning, code quality, cost-efficient for complex tasks |
+| `claude-3.5-sonnet` | Anthropic | Strong reasoning, nuanced understanding |
+| `gpt-4o` | OpenAI | Versatile, good all-around performance |
+| `gemini-2.0-flash` | Google | Fast, good for multi-modal tasks |
+
+### Recommended for Simple Tasks (Quick, High Volume)
+
+| Model | Provider | Best For |
+|-------|----------|----------|
+| `gpt-4o-mini` | OpenAI | Fast, cheap, good for simple operations |
+| `claude-3.5-haiku` | Anthropic | Very fast, cost-effective |
+| `gemini-1.5-flash` | Google | Quick responses, efficient |
+
+### Cost-Efficiency Guidelines
+
+1. **Complex reasoning/orchestration** → `claude-sonnet-4` or `gpt-4o`
+2. **Code generation/review** → `claude-sonnet-4` (often best quality/cost ratio)
+3. **Simple file operations** → `gpt-4o-mini` or `claude-3.5-haiku`
+4. **High-volume tasks** → Smaller models to reduce costs
+5. **Multi-modal (images, docs)** → `gemini-2.0-flash` or `gpt-4o`
 
 ## Naming Conventions
 
